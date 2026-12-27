@@ -692,11 +692,9 @@ fn set_transparent(window: &WebviewWindow, is_dark: Option<bool>) -> bool {
         target_os = "macos" => {
             use window_vibrancy::NSVisualEffectMaterial::HudWindow;
             window_vibrancy::apply_vibrancy(&window, HudWindow, None, None).is_ok()
-        },
-        target_os = "windows" => {
-            window_vibrancy::apply_mica(&window, is_dark).is_ok()
-        },
-        _ => false
+        }
+        target_os = "windows" => window_vibrancy::apply_mica(&window, is_dark).is_ok(),
+        _ => false,
     }
 }
 
@@ -735,6 +733,14 @@ fn calc_attributes_scope(status: Status, actions: Vec<Actions>) -> Scope {
 fn main() {
     tauri::Builder::default()
         .manage(AppState::new())
+        .plugin(tauri_plugin_single_instance::init(|app, _args, _cwd| {
+            if let Some(window) = app.get_webview_window("main") {
+                let _ = window.unminimize();
+                let _ = window.set_focus();
+            }
+        }))
+        .plugin(tauri_plugin_deep_link::init())
+        .plugin(tauri_plugin_http::init())
         .plugin(tauri_plugin_fs::init())
         .plugin(tauri_plugin_process::init())
         .plugin(tauri_plugin_updater::Builder::new().build())
@@ -772,12 +778,20 @@ fn main() {
             calc_attributes_scope,
         ])
         .setup(|app| {
+            #[cfg(any(target_os = "linux", all(debug_assertions, windows)))]
+            {
+                use tauri_plugin_deep_link::DeepLinkExt;
+                if let Err(err) = app.deep_link().register_all() {
+                    eprintln!("failed to register deep link schemes: {err}");
+                }
+            }
+
             let window = app.get_webview_window("main").unwrap();
             window.set_decorations(true)?;
 
-            let packaeg_info = app.package_info();
+            let package_info = app.package_info();
             window.set_title(
-                format!("{} v{}", window.title()?, packaeg_info.version.to_string()).as_str(),
+                format!("{} v{}", window.title()?, package_info.version.to_string()).as_str(),
             )?;
 
             set_transparent(&window, None);

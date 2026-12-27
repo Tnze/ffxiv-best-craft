@@ -16,9 +16,12 @@
     "dependencies": {
         "@element-plus/icons-vue": "^2.3.2",
         "@fluent/bundle": "^0.19.1",
+        "@noble/hashes": "^2.5.1",
         "@tauri-apps/api": "^2.13.0",
         "@tauri-apps/plugin-clipboard-manager": "^2.5.0",
+        "@tauri-apps/plugin-deep-link": "^2.6.3",
         "@tauri-apps/plugin-fs": "^2.8.0",
+        "@tauri-apps/plugin-http": "^2.10.0",
         "@tauri-apps/plugin-opener": "^2.7.3",
         "@tauri-apps/plugin-process": "^2.4.0",
         "@tauri-apps/plugin-updater": "^2.14.1",

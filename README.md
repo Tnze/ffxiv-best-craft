@@ -28,7 +28,7 @@ Download: [Github](https://github.com/Tnze/ffxiv-best-craft/releases/latest)
 - Debian 及 Ubuntu 用户请下载`AppImage`或`deb`文件
 - 其他 Linux 用户请下载`AppImage`文件
 
-## Develope 开发指引
+## Developer 开发指引
 
 <details>
 <summary>Click to expand 点击展开</summary>

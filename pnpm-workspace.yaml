@@ -1,11 +1,11 @@
 peerDependencyRules:
-  allowedVersions:
-    unctx>unplugin: '^2.0.0'
+    allowedVersions:
+        unctx>unplugin: '^2.0.0'
 allowBuilds:
     core-js: true
     esbuild: true
     vue-demi: true
 permissions:
-  vue-router:
-    skills: true
+    vue-router:
+        skills: true
 shellEmulator: true

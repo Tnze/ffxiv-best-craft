@@ -45,6 +45,8 @@ import useSettingsStore from '@/stores/settings';
 import useGearsetsStore from '@/stores/gearsets';
 import useDesignerStore from '@/stores/designer';
 import useRecipeFavoritesStore from '@/stores/recipe-favorites';
+import useMicrosoftAuthStore from '@/stores/microsoft-auth';
+import useSyncStore from '@/stores/sync';
 import { elementPlusLang, languages } from './lang';
 import { selectLanguage } from './fluent';
 import { useRouter } from 'vue-router';
@@ -56,6 +58,8 @@ const settingsStore = useSettingsStore();
 const gearsetsStore = useGearsetsStore();
 const designerStore = useDesignerStore();
 const recipeFavoritesStore = useRecipeFavoritesStore();
+const microsoftAuthStore = useMicrosoftAuthStore();
+const syncStore = useSyncStore();
 const preferredLang = usePreferredLanguages();
 const bgColor = useCssVar('--app-bg-color', ref(null));
 const bgMicaColor = useCssVar('--tnze-mica-bg-color', ref(null));
@@ -129,6 +133,7 @@ async function writeJson(name: string, jsonStr: string) {
             await writeTextFile(name, jsonStr, {
                 baseDir: BaseDirectory.AppData,
             });
+            syncStore.noteLocalWrite(name);
         } catch (err) {
             console.error(err);
             ElMessage({
@@ -141,24 +146,26 @@ async function writeJson(name: string, jsonStr: string) {
         }
     } else {
         window.localStorage.setItem(name, jsonStr);
+        syncStore.noteLocalWrite(name);
     }
 }
 
 onMounted(async () => {
+    void microsoftAuthStore.init();
     await loadStorages();
     // subscribe only after storage load
-    settingsStore.$subscribe(() =>
-        writeJson('settings.json', settingsStore.toJson),
-    );
-    gearsetsStore.$subscribe(() =>
-        writeJson('gearsets.json', gearsetsStore.toJson),
-    );
-    designerStore.$subscribe(() =>
-        writeJson('designer.json', designerStore.toJson),
-    );
-    recipeFavoritesStore.$subscribe(() =>
-        writeJson('recipe-favorites.json', recipeFavoritesStore.toJson),
-    );
+    settingsStore.$subscribe(() => {
+        writeJson('settings.json', settingsStore.toJson);
+    });
+    gearsetsStore.$subscribe(() => {
+        writeJson('gearsets.json', gearsetsStore.toJson);
+    });
+    designerStore.$subscribe(() => {
+        writeJson('designer.json', designerStore.toJson);
+    });
+    recipeFavoritesStore.$subscribe(() => {
+        writeJson('recipe-favorites.json', recipeFavoritesStore.toJson);
+    });
 });
 
 watchEffect(async () => {
@@ -413,19 +420,23 @@ watchEffect(async () => {
 <fluent locale="zh-CN">
 error-save-file = 保存文件 { $file } 失败：{ $err }
 download-desktop-edition = 下载桌面客户端
+
 </fluent>
 
 <fluent locale="zh-TW">
 error-save-file = 儲存檔案 { $file } 失敗：{ $err }
 download-desktop-edition = 下載桌面客戶端
+
 </fluent>
 
 <fluent locale="en-US">
 error-save-file = Failed when saving { $file }: { $err }
 download-desktop-edition = Download Desktop Edition
+
 </fluent>
 
 <fluent locale="ja-JP">
 error-save-file = ファイル { $file } の保存に失敗しました: { $err }
 download-desktop-edition = デスクトップ版のダウンロード
+
 </fluent>

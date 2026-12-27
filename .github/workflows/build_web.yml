@@ -28,6 +28,8 @@ jobs:
               run: npm install -g wasm-pack
             - name: install app dependencies and build it
               run: pnpm i && pnpm run build-web
+              env:
+                  VITE_MS_CLIENT_ID: ${{ vars.VITE_MS_CLIENT_ID }}
             # Run type check after the wasm package is built
             - name: run tsc
               run: pnpm tsc --noEmit

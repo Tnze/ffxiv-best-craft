@@ -10,7 +10,19 @@
         "fs:allow-appdata-read",
         "fs:allow-appdata-write",
         "clipboard-manager:allow-write-text",
+        "deep-link:default",
         "updater:default",
+        {
+            "identifier": "http:default",
+            "allow": [
+                {
+                    "url": "https://login.microsoftonline.com/*"
+                },
+                {
+                    "url": "https://graph.microsoft.com/*"
+                }
+            ]
+        },
         {
             "identifier": "opener:allow-open-url",
             "allow": [
@@ -31,6 +43,9 @@
                 },
                 {
                     "url": "https://hqhelper.nbb.fan/*"
+                },
+                {
+                    "url": "https://login.microsoftonline.com/*"
                 }
             ]
         }
