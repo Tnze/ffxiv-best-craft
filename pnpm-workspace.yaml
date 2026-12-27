@@ -2,4 +2,7 @@ allowBuilds:
     core-js: true
     esbuild: true
     vue-demi: true
+permissions:
+  vue-router:
+    skills: true
 shellEmulator: true

@@ -139,7 +139,7 @@ async fn recipe_level_table(
     res: &mut Response,
 ) -> Result<()> {
     let state = depot
-        .obtain::<AppState>()
+        .get_typed::<AppState>()
         .map_err(|_| StatusError::internal_server_error())?;
     let lang = req.params().get::<str>("lang").unwrap();
     let conn = state
@@ -168,7 +168,7 @@ async fn recipe_level_table_by_job_level(
     res: &mut Response,
 ) -> Result<()> {
     let state = depot
-        .obtain::<AppState>()
+        .get_typed::<AppState>()
         .map_err(|_| StatusError::internal_server_error())?;
     let lang = req.params().get::<str>("lang").unwrap();
     let conn = state
@@ -193,7 +193,7 @@ async fn recipe_level_table_by_job_level(
 #[handler]
 async fn recipe_table(req: &mut Request, depot: &mut Depot, res: &mut Response) -> Result<()> {
     let state = depot
-        .obtain::<AppState>()
+        .get_typed::<AppState>()
         .map_err(|_| StatusError::internal_server_error().detail("Obtain AppState error"))?;
     let lang = req.params().get::<str>("lang").unwrap();
     let conn = state
@@ -307,7 +307,7 @@ async fn recipe_table(req: &mut Request, depot: &mut Depot, res: &mut Response) 
 #[handler]
 async fn craft_type(req: &mut Request, depot: &mut Depot, res: &mut Response) -> Result<()> {
     let state = depot
-        .obtain::<AppState>()
+        .get_typed::<AppState>()
         .map_err(|_| StatusError::internal_server_error())?;
     let lang = req.params().get::<str>("lang").unwrap();
     let conn = state
@@ -338,7 +338,7 @@ async fn recipes_ingredientions(
     res: &mut Response,
 ) -> Result<()> {
     let state = depot
-        .obtain::<AppState>()
+        .get_typed::<AppState>()
         .map_err(|_| StatusError::internal_server_error())?;
     let lang = req.params().get::<str>("lang").unwrap();
     let conn = state
@@ -382,7 +382,7 @@ async fn recipes_ingredientions(
 #[handler]
 async fn recipe_info(req: &mut Request, depot: &mut Depot, res: &mut Response) -> Result<()> {
     let state = depot
-        .obtain::<AppState>()
+        .get_typed::<AppState>()
         .map_err(|_| StatusError::internal_server_error().detail("Obtain AppState error"))?;
     let lang = req.params().get::<str>("lang").unwrap();
     let conn = state
@@ -466,7 +466,7 @@ async fn recipe_collectability(
     res: &mut Response,
 ) -> Result<()> {
     let state = depot
-        .obtain::<AppState>()
+        .get_typed::<AppState>()
         .map_err(|_| StatusError::internal_server_error().detail("Obtain AppState error"))?;
     let lang = req.params().get::<str>("lang").unwrap();
     let conn = state
@@ -490,7 +490,7 @@ async fn recipe_collectability(
 #[handler]
 async fn item_info(req: &mut Request, depot: &mut Depot, res: &mut Response) -> Result<()> {
     let state = depot
-        .obtain::<AppState>()
+        .get_typed::<AppState>()
         .map_err(|_| StatusError::internal_server_error())?;
     let lang = req.params().get::<str>("lang").unwrap();
     let conn = state
@@ -538,7 +538,7 @@ const MEALS_SEARCH_ID: u32 = 45;
 #[handler]
 async fn medicine_table(req: &mut Request, depot: &mut Depot, res: &mut Response) -> Result<()> {
     let state = depot
-        .obtain::<AppState>()
+        .get_typed::<AppState>()
         .map_err(|_| StatusError::internal_server_error())?;
     let lang = req.params().get::<str>("lang").unwrap();
     let conn = state
@@ -552,7 +552,7 @@ async fn medicine_table(req: &mut Request, depot: &mut Depot, res: &mut Response
 #[handler]
 async fn meals_table(req: &mut Request, depot: &mut Depot, res: &mut Response) -> Result<()> {
     let state = depot
-        .obtain::<AppState>()
+        .get_typed::<AppState>()
         .map_err(|_| StatusError::internal_server_error())?;
     let lang = req.params().get::<str>("lang").unwrap();
     let conn = state
@@ -653,7 +653,7 @@ async fn temporary_action_info(
     res: &mut Response,
 ) -> Result<()> {
     let state = depot
-        .obtain::<AppState>()
+        .get_typed::<AppState>()
         .map_err(|_| StatusError::internal_server_error())?;
     let lang = req.params().get::<str>("lang").unwrap();
     let conn = state
