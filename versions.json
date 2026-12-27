@@ -1,47 +1,55 @@
 {
-    "version": "1.5.1",
-    "notes": "- 修复数据源为 YYYY.Games 时，收藏功能将报错的问题",
-    "pub_date": "2026-08-18T14:03:02.873Z",
+    "version": "1.6.0",
+    "notes": "- 增加微软登录、设置同步等功能",
+    "pub_date": "2026-12-27T08:42:24.626Z",
     "platforms": {
-        "linux-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdS9TVU1Sa1R0Smh0YnJWTHRJcEdjbDlpYTQ1a3J0amJzZ0JwdDUxenhJcnJMSkxpWW45RFlmb1gvdE94elFEQmZzSThLR0sxeStON0dadnJ3TkF5MGxQaEUwOTdxd3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3MDYxNjc4CWZpbGU6QmVzdENyYWZ0XzEuNS4xX2FtZDY0LkFwcEltYWdlLnRhci5negphQkZKVjI4cmFoaUlhVjlYazRpWFJTUFFjOG1vOHlIUzFuaTB2YitacVlQMlVpZUMzdVVIczd1R3M1enljTHh4dzVxTUEyY1ZLb2JLRTVFbUlXcDRDUT09Cg==",
-            "url": "https://tnze.yyyy.games/releases/v1.5.1/BestCraft_1.5.1_amd64.AppImage.tar.gz"
-        },
-        "linux-x86_64-appimage": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdS9TVU1Sa1R0SmhDS00xY1pROG83MVBDaWNGOE1YYXJwNTBlbzRUQmpjZ0lSc0E2R0xyZUlZQ0ZiY05LM2w5SE5UdWZhbUtORWZBREJaQ1VQbWN2Y01nZHhESHY5R0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3MDYxNjc4CWZpbGU6QmVzdENyYWZ0XzEuNS4xX2FtZDY0LkFwcEltYWdlClpncnlUU2d1cktZeVVzZjNaRmJqRGptazREcG14Nld0Wm0ycm5JZEdGTXp1YStkNjBJRXlaS05LRGVNd1RRL1QxT21xYUFWelFXUmRoUytpNUFmb0RnPT0K",
-            "url": "https://tnze.yyyy.games/releases/v1.5.1/BestCraft_1.5.1_amd64.AppImage"
-        },
-        "linux-x86_64-deb": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdS9TVU1Sa1R0Sm9vODdWdWxkQXVaQXhrWXhvZndZNUwxYXFEVUZzdnJpQW1aRDFtSmJ1Mm50eXdiMmJrRUdLdExhbVVpS0pYcUZzS0VCWGV5cVJtdzRTZUVvVVErbHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3MDYxNjc4CWZpbGU6QmVzdENyYWZ0XzEuNS4xX2FtZDY0LmRlYgpucnhVQnBPR0lPTTNVQUdmRkRUZzR0eVlYaEYxbmlCVkFTaEVnTlU0NWN0eGZZeE1xZ3ZQZFNINjlIL1c2MVBtY1BaTS9MZHozQkJ0WTdndXdyZDlBQT09Cg==",
-            "url": "https://tnze.yyyy.games/releases/v1.5.1/BestCraft_1.5.1_amd64.deb"
-        },
-        "linux-x86_64-rpm": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdS9TVU1Sa1R0Smdjbm1xUGtZN05SWmtGN0NHaFd6eWdVUVg1U3ZkdkFZZWZlblJ3WnVoN3VBcGE2NXNack0vYWZxOHVOWVQrU05tTG92a3NIN0RqQWN6Mk5XUElNbVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3MDYxNjc4CWZpbGU6QmVzdENyYWZ0LTEuNS4xLTEueDg2XzY0LnJwbQpBMENoRWtRNFRkd2IxMTkyY2M2a1VuK2pvdDZ6MGFIaTZPNG1hRmZQcDZDYmQyTWtsazJKd3JNNCtlaXFCdWtINUtkNWhkVytEMXplRnlQMHZLMUtEdz09Cg==",
-            "url": "https://tnze.yyyy.games/releases/v1.5.1/BestCraft-1.5.1-1.x86_64.rpm"
-        },
         "windows-aarch64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdS9TVU1Sa1R0Sm44L3dDS2s1UVZFUGxuMmtWVHhiQzBZSi8xQVcwbWpzWGxsTWNRcmM5YkJENVRQbzJZM2x3NVdlek9yL01CdDBGZHUxVDBCQ010NUVLRmZDQUx1YkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3MDYxNzQ5CWZpbGU6QmVzdENyYWZ0XzEuNS4xX2FybTY0X3poLUNOLm1zaS56aXAKcFRYeUptTXUrdERNS3g1cVV3RHc5WWRpR3pyVURTV01kMnJ3RitUUVVzb0xiMW9kN2JJMERmQ2hkeXRUQ2M3WTllT3M0aElPaVBTODdqYy82ZnVJQkE9PQo=",
-            "url": "https://tnze.yyyy.games/releases/v1.5.1/BestCraft_1.5.1_arm64_zh-CN.msi.zip"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdS9TVU1Sa1R0SnR2TkdkNSsrUGlzb1UrVHU0TUVpbjRnbFlLQ3RxamhVQk9jTm1VYzdHVm16T25QNy8yMjRJYTlwWEtPMnNQVFZzQlhxSk92VnJHdU1FSXJFTmduY1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYwMzA2CWZpbGU6QmVzdENyYWZ0XzEuNi4wX2FybTY0X3poLUNOLm1zaS56aXAJdmVyc2lvbjoxLjYuMApZQndIUVFpQWdEZkY1TlliTkJBRWwwajY2SDlqZEJPVlFKVlhkbmlvL2JEYTczbEljMkx1d3l3ODRtNWs1RjZpVlRSMUlHM2VIQy9lVnNWanRuenNDUT09Cg==",
+            "url": "https://tnze.yyyy.games/releases/v1.6.0/BestCraft_1.6.0_arm64_zh-CN.msi.zip"
         },
         "windows-aarch64-msi": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdS9TVU1Sa1R0SmhtZFlTWWFoTm04VzdlQzJRQlphaEVWdGFDUHhBL3RTOVNJR2tPM2g1eXlYNmhkZ1BMQlMwc20xT0FsRjVKempCT1NiUi9PbTlYdlFMa2VOK25xN1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3MDYxNzQ5CWZpbGU6QmVzdENyYWZ0XzEuNS4xX2FybTY0X3poLUNOLm1zaQowRUJUcm15SFBpc3hvOFN2b2czRHlUakJuUXF3YkpkRW1xaXIyQUdScEoyYUNhU0lIcmdPRzMvVjRwMkNmeHdOMDUvZWJUNFdIMC9jOFRpaEVWRnVEQT09Cg==",
-            "url": "https://tnze.yyyy.games/releases/v1.5.1/BestCraft_1.5.1_arm64_zh-CN.msi"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdS9TVU1Sa1R0Smc4V0ZNSC9rQkdhekkzeEFJelhQNy9remtBY3hpU0JDYng4SVBSNDdZUnI1MzV5RkQyV3BKTWc4dEZRaFcxQ01LWHpZK3BkeXJkNWl0dFJvZTEzNXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYwMzA2CWZpbGU6QmVzdENyYWZ0XzEuNi4wX2FybTY0X3poLUNOLm1zaQl2ZXJzaW9uOjEuNi4wCm9rNVhoOXZFd3hFUE1PV0Q4MU04Y21DQUcxRXEyVlNJNzhTYkZSMU1rbCtEdUJZRk04Ty9ITk9vVUVTNDF2SlVjdmc0dU9abi85Q2xUTEJmNXY4U0JRPT0K",
+            "url": "https://tnze.yyyy.games/releases/v1.6.0/BestCraft_1.6.0_arm64_zh-CN.msi"
         },
         "windows-aarch64-nsis": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdS9TVU1Sa1R0Sml6MjFJUWhzNW5tUTQ3bDVyOGc1WXV3STRqTDNkV2xFZVN3R2ZpMHIzbFNKeWNEYjlXdnp6ejVZdTBzbXpRcUl5VkZiNlRkdWF6SHMwWEZPS0RRWlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3MDYxNzQ5CWZpbGU6QmVzdENyYWZ0XzEuNS4xX2FybTY0LXNldHVwLmV4ZQpaUmVDTVlWK1ppWjl1NXh1cHU1c2pITVFuelNTQTZpOEdzdGtVYkpUTGd0SVNmVG9zeksyZWQxc2FlNHNTZEpPcU45aHFRZ25xRUd6dGZyQ2ljck1CZz09Cg==",
-            "url": "https://tnze.yyyy.games/releases/v1.5.1/BestCraft_1.5.1_arm64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdS9TVU1Sa1R0SnNzdTNkaWFmZGxONlJJSmkwNnF2VkpERUd2YVdHb0ZLY0hkWE81L2dSVWVhS0pHMzRGTXkwOHVHZG92aHNMTlQ1eGZhRG16anZuRDliZy80SFNuOFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYwMzA2CWZpbGU6QmVzdENyYWZ0XzEuNi4wX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNi4wCjk2cXhmUlJKZmVMTWR6RG4wUjIrWFU1dnVOUm1zbEgySytzR28wcndBdDBZc2c1aVg4UGF3RU1xVDZQdGx5ekJoeHdJd0ovVWRoL2pER3greCs0QkR3PT0K",
+            "url": "https://tnze.yyyy.games/releases/v1.6.0/BestCraft_1.6.0_arm64-setup.exe"
+        },
+        "linux-x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdS9TVU1Sa1R0SmhHTW0rNWdNMlJVeno0clI4SFNtSmM1N0U5TlZpR0RDSk02TFlndDZLSkpzMHJ6WmVvR0QxYlhCQnZwRUlSOUt4QkxSZWZZMFlVVDgvY0lER1JUNWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYwMzExCWZpbGU6QmVzdENyYWZ0XzEuNi4wX2FtZDY0LkFwcEltYWdlLnRhci5negl2ZXJzaW9uOjEuNi4wCktDRHhKMTF4L2QvaU50NlVyWlZ2dnlUbVVKREdpdzgwcEhibEFMRnFiL0txeDZteDdwbFpFQUl0VWszck5IUWFNUnNvcnEzMVpUUVJTSEVBbzBSUUFnPT0K",
+            "url": "https://tnze.yyyy.games/releases/v1.6.0/BestCraft_1.6.0_amd64.AppImage.tar.gz"
+        },
+        "linux-x86_64-appimage": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdS9TVU1Sa1R0Smt1RXMxTVhUQ2xHczNCd0RDclJuTDRERSs2bGYzT2lXTlpta0R5clFYOEFCU2RSRXM0ZjAybWJ1VkxrempiYk94eVVmUWVtWjFRK05zTDdMejJxWEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYwMzExCWZpbGU6QmVzdENyYWZ0XzEuNi4wX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MS42LjAKNEFhUVFKQnhiaG9Tc3N6QiszT01MRjU3ZUFxL0xGenJIY2FZVEhjaFJOVzl2ZHZFdlRXdTBiRWR1L3Z4anJUUEFQUGx6c2ZPQ29OMFVxalNGR1N6QVE9PQo=",
+            "url": "https://tnze.yyyy.games/releases/v1.6.0/BestCraft_1.6.0_amd64.AppImage"
+        },
+        "linux-x86_64-deb": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdS9TVU1Sa1R0Sm4zUU1pZHBkWTFmZ0FNdkVxQ1Bqekh4elRBUytoTGp2ZmZRczVram1Ra0VNZ1ZLcGpxYnpEdVRCUkVXYm1RZzkwQmRhNGkvTnMwaVNKOVZLSENSQ1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYwMzExCWZpbGU6QmVzdENyYWZ0XzEuNi4wX2FtZDY0LmRlYgl2ZXJzaW9uOjEuNi4wCmk3ekszMkxEcjBwdlhSK1k5anNMcWppbitLMUljWXZ6REQ2VjVuWDl4Y3JUOGRKMlRoQnNuZmpLVEVsN2FVbFRmVHJhZitRVUFqb0RyTi9sdzNBeUJBPT0K",
+            "url": "https://tnze.yyyy.games/releases/v1.6.0/BestCraft_1.6.0_amd64.deb"
+        },
+        "linux-x86_64-rpm": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdS9TVU1Sa1R0SnBEcm81eXlRNGtaVUc2M1hJTHR2YThqT3lvNWZKQlhKVFdDM1JVZWRhd3Mvb2ZqRDVnL2Q3Y09IUXhMV29BRDRyWkV0SkM1dFFRYjBnK2YvRkxTOXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYwMzExCWZpbGU6QmVzdENyYWZ0LTEuNi4wLTEueDg2XzY0LnJwbQl2ZXJzaW9uOjEuNi4wCk9TRFIrK1pPYjhzWGxJSndUd1BOQTVOZk9ob0Mvc0RodVQxZWJoOGxzSUhJcVhiVys3Qk83c2VVZzdCS1lEQXY0Mm13NlhQRDRrTXhKWnNQZmc2c0RBPT0K",
+            "url": "https://tnze.yyyy.games/releases/v1.6.0/BestCraft-1.6.0-1.x86_64.rpm"
         },
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdS9TVU1Sa1R0Smd5anc5dGJxTkV2eTVTdTlKWnAvZElqYWtXOVIxMGFsTDZQeVpvVHdxcTVxS051Q0tmM1owTGhnRUxNVFJzSEtxMnAzZlJPeEoxN3dmYXdCU1lndWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3MDYxNzc1CWZpbGU6QmVzdENyYWZ0XzEuNS4xX3g2NF96aC1DTi5tc2kuemlwCmlISnZwdXo2NXBjM0JwcnBaSnE4cEtWVEZJb3JkaVBUUkU5UkYvZWZreXI0TnRqUGtoMk9LM21taSs1emFzZklLVUsxRVFObGlmbm8rYmZIbDF2eERnPT0K",
-            "url": "https://tnze.yyyy.games/releases/v1.5.1/BestCraft_1.5.1_x64_zh-CN.msi.zip"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdS9TVU1Sa1R0SnBwelQvdSs1MENCR3g0KzdnaGpFcUlnZFpUT2lXdVUwcnk3cFdPQmFwZ01xdmY5aW4xWitFVitXM3paL09zT0lIYXB0dDdTb0FhTEtPcGw1U2RGa1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYwMzQwCWZpbGU6QmVzdENyYWZ0XzEuNi4wX3g2NF96aC1DTi5tc2kuemlwCXZlcnNpb246MS42LjAKcDlrcWVxdHRLbGw3aUR0aUl5R21pbU96VE05ODRwaUIwMjhPb21ONEtiT2Q0VDI3R3dWUm40SDJvMGVYNllGUElZc1BSc2RkVnlnQmJsaUpubmZFQXc9PQo=",
+            "url": "https://tnze.yyyy.games/releases/v1.6.0/BestCraft_1.6.0_x64_zh-CN.msi.zip"
         },
         "windows-x86_64-msi": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdS9TVU1Sa1R0SnN0WEZBMWZiU3V6UzJVNVVQY0QrTzNLM0R1eTRyNkI5NUpBT0YwVmd1bWR2RUpuaXZFM2FOYng2QUk4NGpSUHRjNk1vWHRUSlZjNmVPNDFCN2hBL1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3MDYxNzc1CWZpbGU6QmVzdENyYWZ0XzEuNS4xX3g2NF96aC1DTi5tc2kKbVNJaHYwVVpQemhGVElKbXQzWEhSWkZqVE1IZ1IrUkNrMWxkcjAwZmVLWFVvaFBHWk9ma2FPMjlzZXBYUEd3UnNOTDdoZVVPSW52WDBteWdSdUVUQUE9PQo=",
-            "url": "https://tnze.yyyy.games/releases/v1.5.1/BestCraft_1.5.1_x64_zh-CN.msi"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdS9TVU1Sa1R0SnZtc3BzYzlKTmxyMUorci9MMWNlamRsWk1GdGMvaUw0YTlWb01KdnlPRzEwWU9KQzlSVlo1R0FORGtvS0tLdjB4TkpIcE1GaXYvZlZqdzNtTUFiRVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYwMzQwCWZpbGU6QmVzdENyYWZ0XzEuNi4wX3g2NF96aC1DTi5tc2kJdmVyc2lvbjoxLjYuMApEWDB6cjRuOE96UDhudVBzc0NnSGdhWnJhd1lUc0VydWd3M2Ryc0gvRzQ3QjhOTWNSWGFBV3JvZjhxakJ2WmdHZGxyMFhPbzFNSHRYNFBkdFJ0ZHhEQT09Cg==",
+            "url": "https://tnze.yyyy.games/releases/v1.6.0/BestCraft_1.6.0_x64_zh-CN.msi"
         },
         "windows-x86_64-nsis": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdS9TVU1Sa1R0SmlsZmtUcGlnSUs2c0VYallndVRocDl0V1ErUFQza2pLN01FSy9USTlJT1UyaGV4VkRTZHJodTE3T3pMcmlzdVhqeUF0MkJtTjFSS3BlS1YrZWthM2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3MDYxNzc1CWZpbGU6QmVzdENyYWZ0XzEuNS4xX3g2NC1zZXR1cC5leGUKL1UyYUluMFJCUWplQ2xvc1dNWUZORWhjSFpWYUdUUVhHSWdUcXNKeXFLbjRLUFdCQStjQW1wb3NlL2JTOVBWMmJjMnRCcnQrZWRvK2lhZm5OVWhKQlE9PQo=",
-            "url": "https://tnze.yyyy.games/releases/v1.5.1/BestCraft_1.5.1_x64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdS9TVU1Sa1R0SnJqRVdFdlMxdWxGWUFYcm9ITDErV1IrT3lDOUd4ckU2NXFWZHN1T2JoSkd6UjduODhMNzhBL2pCY3ByVlhLYTVnUS8wUDYxNU5nTnFOSWxUeG9LQ1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYwMzQwCWZpbGU6QmVzdENyYWZ0XzEuNi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjYuMApmMjFUZW9ybHJrYTlPMkJuS2lsN1FhWE5yVExmMm5CNTRGOUpYVVJkVGJnMXJiRko3ODJPQkNjZFJTbFFLenlyWVFzeDlqR1U4Mk5XWjBXRVVjM2tDZz09Cg==",
+            "url": "https://tnze.yyyy.games/releases/v1.6.0/BestCraft_1.6.0_x64-setup.exe"
+        },
+        "darwin-aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdS9TVU1Sa1R0SnMrandOUjArRzlmeVRLYktvYTZoZnZ5R2hvYlhzK3VZVE5oZmxWK3RieFp6aWlORUx2UFRZNTJPRDJhRTI4NjBXay9NMCtnNmw2TGszcnVWRlJ4elFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYwOTI2CWZpbGU6QmVzdENyYWZ0LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjYuMAp5dnBsMWtvd0tLa1p2bnVJb1Y2RzlDQnFDeDNtSmhDamhjVXdVNHRWSXpnd21EcmFkUW5YMWFGWFllMzZkSGYyekZpV1lRbm51L1ZzZFVjUWRpZTdDdz09Cg==",
+            "url": "https://tnze.yyyy.games/releases/v1.6.0/BestCraft_aarch64.app.tar.gz"
+        },
+        "darwin-aarch64-app": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdS9TVU1Sa1R0SnMrandOUjArRzlmeVRLYktvYTZoZnZ5R2hvYlhzK3VZVE5oZmxWK3RieFp6aWlORUx2UFRZNTJPRDJhRTI4NjBXay9NMCtnNmw2TGszcnVWRlJ4elFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYwOTI2CWZpbGU6QmVzdENyYWZ0LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjYuMAp5dnBsMWtvd0tLa1p2bnVJb1Y2RzlDQnFDeDNtSmhDamhjVXdVNHRWSXpnd21EcmFkUW5YMWFGWFllMzZkSGYyekZpV1lRbm51L1ZzZFVjUWRpZTdDdz09Cg==",
+            "url": "https://tnze.yyyy.games/releases/v1.6.0/BestCraft_aarch64.app.tar.gz"
         }
     }
 }
